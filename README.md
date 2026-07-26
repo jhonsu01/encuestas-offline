@@ -1,5 +1,9 @@
 # 📋 Encuestas Offline — Android + Windows (LAN, sin nube)
 
+<div align="center">
+  <img src="./assets/banner.png" alt="encuestas-offline  Banner" width="100%" />
+  </div>
+
 Sistema de recolección de encuestas **offline-first** con sincronización por **red local**
 (WiFi/LAN), autodetección de servidor (mDNS + UDP broadcast) y transferencia por lotes.
 **No usa ningún servicio en la nube ni requiere internet.**
